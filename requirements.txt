@@ -1,0 +1,9 @@
+vosk
+sounddevice
+pyautogui
+pyperclip
+pillow
+pytesseract
+opencv-python
+numpy
+pyttsx3

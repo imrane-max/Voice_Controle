@@ -1,0 +1,64 @@
+{
+    "commands": [
+        {
+            "command": "open my favorite website",
+            "action": "open_url",
+            "value": "https://youtube.com"
+        },
+        {
+            "command": "open my portfolio",
+            "action": "open_url",
+            "value": "https://imrane-max.github.io/Imrane-NaitemBark/"
+        },
+        {
+            "command": "write my signature",
+            "action": "type_text",
+            "value": "Created by BrickVono"
+        },
+        {
+            "command": "search my project",
+            "action": "google",
+            "value": "Python desktop voice assistant"
+        },
+        {
+            "command": "search minecraft videos",
+            "action": "youtube",
+            "value": "Minecraft tutorials"
+        },
+        {
+            "command": "say hello",
+            "action": "speak",
+            "value": "Hello! I am BrickVono."
+        },
+        {
+            "command": "open my editor",
+            "action": "open_app",
+            "value": "C:/Program Files/Notepad++/notepad++.exe"
+        },
+        {
+            "command": "take my screenshot",
+            "action": "screenshot",
+            "value": ""
+        },
+        {
+            "command": "read my screen",
+            "action": "ocr",
+            "value": ""
+        },
+        {
+            "command": "copy everything",
+            "action": "hotkey",
+            "value": "ctrl+a"
+        },
+        {
+            "command": "open my projects folder",
+            "action": "open_folder",
+            "value": "C:/Users/BrickVono2015/Desktop/Codes"
+        },
+        {
+            "command": "you tube",
+            "action": "youtube",
+            "value": ""
+        }
+    ]
+}
